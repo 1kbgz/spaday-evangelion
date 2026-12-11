@@ -11,9 +11,9 @@
     "@ui-sdk/core": "0.1.0-beta.24",
     "@ui-sdk/react": "0.1.0-beta.24",
     "@xyflow/react": "13.0.3",
-    "react": "19.2.4",
-    "react-dom": "19.2.4",
-    "three": "0.170.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
   },
   "devDependencies": {
     "@fontsource-variable/archivo": "^5.3.1",
@@ -26,7 +26,7 @@
     "@fontsource/share-tech-mono": "^5.3.1",
     "@fontsource/shippori-mincho-b1": "^5.3.1",
     "esbuild": "0.28.2",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0"
   },
   "version": "0.0.0",
