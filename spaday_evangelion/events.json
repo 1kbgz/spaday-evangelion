@@ -156,5 +156,21 @@
       "eva-change",
       "value"
     ]
+  },
+  "topo-map": {
+    "onViewChange": [
+      "eva-view-change",
+      "view"
+    ],
+    "onSelectMarker": [
+      "eva-select",
+      "selectedMarkerId"
+    ],
+    "onSurfaceLoad": [
+      "eva-surface-load"
+    ],
+    "onSurfaceError": [
+      "eva-surface-error"
+    ]
   }
 }

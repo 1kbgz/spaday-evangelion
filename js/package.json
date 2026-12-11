@@ -12,7 +12,8 @@
     "@ui-sdk/react": "0.1.0-beta.24",
     "@xyflow/react": "13.0.3",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "three": "0.170.0"
   },
   "devDependencies": {
     "@fontsource-variable/archivo": "^5.3.1",
