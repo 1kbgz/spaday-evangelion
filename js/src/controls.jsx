@@ -191,8 +191,11 @@ export const controls = {
       ))}
     </RadioGroup>
   ),
-  "segmented-control": ({ items = [], ...p }) => (
-    <SegmentedControl {...p} className="eu-seg">
+  "segmented-control": ({ items = [], className, ...p }) => (
+    <SegmentedControl
+      {...p}
+      className={className ? `eu-seg ${className}` : "eu-seg"}
+    >
       {items.map((i) => (
         <SegmentedControlItem
           key={i.value}

@@ -18,7 +18,7 @@ with sync_playwright() as playwright:
     switch.press("Space")
     expect(switch).to_be_checked()
     expect(gauge).to_have_attribute("aria-valuenow", "80")
-    page.get_by_role("button", name="Reset reserve").click()
+    page.locator("eva-button").get_by_role("button", name="Reset reserve").click()
     expect(switch).not_to_be_checked()
     expect(gauge).to_have_attribute("aria-valuenow", "30")
 

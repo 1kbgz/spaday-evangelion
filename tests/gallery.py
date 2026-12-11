@@ -19,8 +19,8 @@ with sync_playwright() as playwright:
     page.on("pageerror", lambda exc: errors.append(str(exc)))
     page.goto(sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8120/?theme=mono")
     page.get_by_role("heading", level=1).first.wait_for(timeout=150_000)
-    selector = page.get_by_role("combobox", name="Theme", exact=True)
-    expect(selector).to_have_value("mono")
+    selector = page.get_by_role("radiogroup", name="Theme", exact=True)
+    expect(selector.get_by_role("radio", name="MONO", exact=True)).to_be_checked()
     sections = page.locator("main section")
     expect(sections).to_have_count(len(expected))
     assert set(sections.evaluate_all("(els) => els.map(el => el.id)")) == expected
@@ -37,7 +37,9 @@ with sync_playwright() as playwright:
         ("modern", "modern", "#d5b465", "Geist Variable"),
         ("mono", "mono", "#e9e9e9", "Geist Variable"),
     ):
-        selector.select_option(theme)
+        option = selector.get_by_role("radio", name=theme.upper(), exact=True)
+        option.click()
+        expect(option).to_be_checked()
         expect(page.locator(f'main section .eu-shell[data-theme="{palette}"]')).to_have_count(len(expected))
         section("emergency").get_by_text("Raise emergency").click()
         alarm = section("emergency").get_by_role("alertdialog")
@@ -87,6 +89,7 @@ with sync_playwright() as playwright:
     expect(section("button").locator("output")).to_have_text("Check complete")
 
     flow = section("flow")
+    expect(flow.get_by_role("heading", name="Logic Flow", exact=True)).to_be_visible()
     expect(flow.locator(".react-flow__node")).to_have_count(2)
     expect(flow.locator(".react-flow__edge")).to_have_count(1)
     for slug in ("area-chart", "line-chart", "bar-chart"):
