@@ -1,10 +1,14 @@
 # Using Evangelion components
 
-The package exports 46 Python classes covering Evangelion UI's 41 component pages, its Sync Block, and separate controls for Textarea, Checkbox Group, AT Field Monitor, and Emergency Trigger. The gallery renders each class and includes working controls, charts, and alarms.
+The package exports 47 Python classes covering Evangelion UI's 42 component pages, its Sync Block, and separate controls for Textarea, Checkbox Group, AT Field Monitor, and Emergency Trigger. The gallery renders each class and includes working controls, charts, and alarms.
 
 ## Logic Flow
 
 Use `EvaFlow(graph=...)` to render a Logic Flow diagram. The `graph` contains nodes and links between their ports. The component gallery includes a two-node example under **Logic Flow**.
+
+## Topographic map
+
+Use `EvaTopoMap(surface=...)` for a WebGL2 terrain view. The gallery uses seeded procedural terrain so it can render without elevation tile requests. Pass a grid of elevation values for measured data. Bind `view` with the `eva-view-change` event to track camera changes, or `selectedMarkerId` with `eva-select` to track the selected marker.
 
 ## Bind a property
 

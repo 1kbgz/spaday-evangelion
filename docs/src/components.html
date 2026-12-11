@@ -106,6 +106,9 @@
     <a href="#logic-flow">Logic Flow</a>
   </li>
   <li class="fd-toc-item" data-depth="1">
+    <a href="#topographic-map">Topographic map</a>
+  </li>
+  <li class="fd-toc-item" data-depth="1">
     <a href="#bind-a-property">Bind a property</a>
   </li>
   <li class="fd-toc-item" data-depth="1">
@@ -123,10 +126,14 @@
       <div class="fd-prose">
   <section class="tex2jax_ignore mathjax_ignore" id="using-evangelion-components">
 <h1>Using Evangelion components<a class="headerlink" href="#using-evangelion-components" title="Link to this heading">¶</a></h1>
-<p>The package exports 46 Python classes covering Evangelion UI’s 41 component pages, its Sync Block, and separate controls for Textarea, Checkbox Group, AT Field Monitor, and Emergency Trigger. The gallery renders each class and includes working controls, charts, and alarms.</p>
+<p>The package exports 47 Python classes covering Evangelion UI’s 42 component pages, its Sync Block, and separate controls for Textarea, Checkbox Group, AT Field Monitor, and Emergency Trigger. The gallery renders each class and includes working controls, charts, and alarms.</p>
 <section id="logic-flow">
 <h2>Logic Flow<a class="headerlink" href="#logic-flow" title="Link to this heading">¶</a></h2>
 <p>Use <code class="docutils literal notranslate"><span class="pre">EvaFlow(graph=...)</span></code> to render a Logic Flow diagram. The <code class="docutils literal notranslate"><span class="pre">graph</span></code> contains nodes and links between their ports. The component gallery includes a two-node example under <strong>Logic Flow</strong>.</p>
+</section>
+<section id="topographic-map">
+<h2>Topographic map<a class="headerlink" href="#topographic-map" title="Link to this heading">¶</a></h2>
+<p>Use <code class="docutils literal notranslate"><span class="pre">EvaTopoMap(surface=...)</span></code> for a WebGL2 terrain view. The gallery uses seeded procedural terrain so it can render without elevation tile requests. Pass a grid of elevation values for measured data. Bind <code class="docutils literal notranslate"><span class="pre">view</span></code> with the <code class="docutils literal notranslate"><span class="pre">eva-view-change</span></code> event to track camera changes, or <code class="docutils literal notranslate"><span class="pre">selectedMarkerId</span></code> with <code class="docutils literal notranslate"><span class="pre">eva-select</span></code> to track the selected marker.</p>
 </section>
 <section id="bind-a-property">
 <h2>Bind a property<a class="headerlink" href="#bind-a-property" title="Link to this heading">¶</a></h2>
@@ -189,6 +196,9 @@
     </svg><ul class="fd-toc-list">
   <li class="fd-toc-item" data-depth="1">
     <a href="#logic-flow">Logic Flow</a>
+  </li>
+  <li class="fd-toc-item" data-depth="1">
+    <a href="#topographic-map">Topographic map</a>
   </li>
   <li class="fd-toc-item" data-depth="1">
     <a href="#bind-a-property">Bind a property</a>
