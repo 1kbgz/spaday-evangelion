@@ -58,6 +58,13 @@ with sync_playwright() as playwright:
         )
         expect(tabs.get_by_role("tab", name="Reserve")).to_have_attribute("aria-selected", "true")
 
+    topo = section("topo-map")
+    expect(topo.locator("canvas").first).to_be_visible()
+    top_view = topo.get_by_role("button", name="TOP", exact=True)
+    top_view.click()
+    expect(top_view).to_have_attribute("aria-pressed", "true")
+    expect(topo.locator("eva-topo-map")).to_have_js_property("view", "top")
+
     group = section("checkbox-group")
     expect(group.get_by_role("checkbox", name="Primary")).to_be_checked()
     group.get_by_role("checkbox", name="Reserve").click()

@@ -9,7 +9,7 @@
 
 ## Overview
 
-The package wraps 46 components as Spaday elements. Select `packages=["evangelion"]` when serving a page. Bind a component to a store field to share its state with the rest of the page.
+The package wraps 47 components as Spaday elements. Select `packages=["evangelion"]` when serving a page. Bind a component to a store field to share its state with the rest of the page.
 
 ```python
 from spaday_evangelion import EvaSwitch

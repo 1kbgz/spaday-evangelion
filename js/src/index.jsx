@@ -26,6 +26,8 @@ import { EvaStatTile } from "../vendor/sync/stat-tile";
 import { EvaStatusPlate } from "../vendor/sync/status-plate";
 import { EvaSyncBlock } from "../vendor/sync/sync-block";
 import { EvaSystemMap } from "../vendor/system-map";
+import { EvaTopoMap } from "../vendor/topo-map";
+import topoMapCss from "../vendor/styles/evangelion-topo-map.css" with { type: "text" };
 import { EvaWaveform } from "../vendor/waveform";
 import flowBaseCss from "@xyflow/react/dist/base.css" with { type: "text" };
 import connectorsCss from "../vendor/styles/evangelion-connectors.css" with { type: "text" };
@@ -50,6 +52,7 @@ stylesheet.replaceSync(
     emergencyCss,
     flowCss,
     systemMapCss,
+    topoMapCss,
     syncCss,
     alertFlashCss,
     areaChartCss,
@@ -99,6 +102,7 @@ const components = {
   "sync-block": EvaSyncBlock,
   "system-map": EvaSystemMap,
   waveform: EvaWaveform,
+  "topo-map": EvaTopoMap,
 };
 
 // WebKit can extend a selection outside the shadow root while React Flow pans.
@@ -139,6 +143,7 @@ const required = {
   flow: ["graph"],
   "level-bars": ["columns"],
   "system-map": ["nodes"],
+  "topo-map": ["surface"],
 };
 
 for (const [slug, fields] of Object.entries(catalog)) {
@@ -158,7 +163,11 @@ for (const [slug, fields] of Object.entries(catalog)) {
             host[field] = callback === "onSelect" ? (value?.id ?? null) : value;
           host.dispatchEvent(
             new CustomEvent(event, {
-              detail: field ? { [field]: host[field] } : (value ?? null),
+              detail: field
+                ? { [field]: host[field] }
+                : value instanceof Error
+                  ? value.message
+                  : (value ?? null),
               bubbles: true,
               composed: true,
             }),

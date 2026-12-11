@@ -79,6 +79,13 @@ samples = {
         "emergency": {"message": "Alarm test", "sound": False},
     },
     "flow": {"graph": graph, "height": 300},
+    "topo-map": {
+        "surface": {"type": "custom", "seed": 4, "range": [0, 1200]},
+        "header": {"title": "Terrain survey"},
+        "height": 300,
+        "resolution": 64,
+        "elevationRuler": True,
+    },
     "waveform": {"phase": 17, "paused": True, "height": 200},
     "input": {"label": "Operator", "value": "Maya"},
     "textarea": {"label": "Notes", "value": "Ready for next shift"},
