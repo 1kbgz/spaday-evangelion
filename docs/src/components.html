@@ -103,6 +103,9 @@
     </button>
     <div id="fd-toc-mobile" hidden><ul class="fd-toc-list">
   <li class="fd-toc-item" data-depth="1">
+    <a href="#logic-flow">Logic Flow</a>
+  </li>
+  <li class="fd-toc-item" data-depth="1">
     <a href="#bind-a-property">Bind a property</a>
   </li>
   <li class="fd-toc-item" data-depth="1">
@@ -121,6 +124,10 @@
   <section class="tex2jax_ignore mathjax_ignore" id="using-evangelion-components">
 <h1>Using Evangelion components<a class="headerlink" href="#using-evangelion-components" title="Link to this heading">¶</a></h1>
 <p>The package exports 46 Python classes covering Evangelion UI’s 41 component pages, its Sync Block, and separate controls for Textarea, Checkbox Group, AT Field Monitor, and Emergency Trigger. The gallery renders each class and includes working controls, charts, and alarms.</p>
+<section id="logic-flow">
+<h2>Logic Flow<a class="headerlink" href="#logic-flow" title="Link to this heading">¶</a></h2>
+<p>Use <code class="docutils literal notranslate"><span class="pre">EvaFlow(graph=...)</span></code> to render a Logic Flow diagram. The <code class="docutils literal notranslate"><span class="pre">graph</span></code> contains nodes and links between their ports. The component gallery includes a two-node example under <strong>Logic Flow</strong>.</p>
+</section>
 <section id="bind-a-property">
 <h2>Bind a property<a class="headerlink" href="#bind-a-property" title="Link to this heading">¶</a></h2>
 <p>Select the package with <code class="docutils literal notranslate"><span class="pre">packages=[&quot;evangelion&quot;]</span></code>. Each component publishes its properties and events through its Spaday schema. This switch writes its checked state to the store when the user changes it.</p>
@@ -180,6 +187,9 @@
       <path class="fd-toc-track" fill="none" />
       <path class="fd-toc-thumb" fill="none" />
     </svg><ul class="fd-toc-list">
+  <li class="fd-toc-item" data-depth="1">
+    <a href="#logic-flow">Logic Flow</a>
+  </li>
   <li class="fd-toc-item" data-depth="1">
     <a href="#bind-a-property">Bind a property</a>
   </li>

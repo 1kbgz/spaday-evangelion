@@ -1,14 +1,14 @@
 from spaday import SetField, cond, element, field, lit
 from spaday.backends.starlette import serve
 
-from . import EvaProgress, EvaSwitch, package
+from . import EvaButton, EvaProgress, EvaSwitch, package
 
 page = element(
     "main",
     element("h1", "Auxiliary power"),
     EvaSwitch(label="Enable reserve").bind("checked", "reserve", mode="two-way", event="eva-change"),
     EvaProgress(label="Available capacity", showValue=True).compute("value", cond(field("reserve"), lit(80), lit(30))),
-    element("button", "Reset reserve").on("click", SetField("reserve", lit(False))),
+    EvaButton(label="Reset reserve", variant="primary").on("click", SetField("reserve", lit(False))),
 )
 initial_store = {"reserve": False}
 url_fields = {}

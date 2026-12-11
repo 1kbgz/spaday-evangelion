@@ -3,7 +3,7 @@
 from spaday import SetField, element, lit
 from spaday.backends.starlette import serve
 
-from . import package
+from . import EvaSegmentedControl, package
 
 items = [
     {"value": "primary", "label": "Primary", "body": "Primary circuit online."},
@@ -132,7 +132,7 @@ def preview(cls):
         children.append(element("output").bind("textContent", "status"))
     return element(
         "section",
-        element("h2", slug.replace("-", " ").title()),
+        element("h2", "Logic Flow" if slug == "flow" else slug.replace("-", " ").title()),
         *children,
         component,
         id=slug,
@@ -142,14 +142,12 @@ def preview(cls):
 page = element(
     "main",
     element("h1", "Evangelion UI"),
-    element(
-        "label",
-        "Theme ",
-        element(
-            "select",
-            *(element("option", value=t).text(t.title()) for t in ("original", "modern", "mono")),
-        ).bind("value", "theme", mode="two-way", event="change"),
-    ),
+    EvaSegmentedControl(
+        items=[{"value": theme, "label": theme.upper()} for theme in ("original", "modern", "mono")],
+        options={"aria-label": "Theme", "className": "eu-theme-seg"},
+    )
+    .bind("value", "theme", mode="two-way", event="eva-change")
+    .bind("theme", "theme"),
     *(preview(cls) for cls in package.components),
 )
 initial_store = {"theme": "original", "alarm": False, "status": ""}

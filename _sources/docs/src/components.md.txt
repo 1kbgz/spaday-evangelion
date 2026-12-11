@@ -2,6 +2,10 @@
 
 The package exports 46 Python classes covering Evangelion UI's 41 component pages, its Sync Block, and separate controls for Textarea, Checkbox Group, AT Field Monitor, and Emergency Trigger. The gallery renders each class and includes working controls, charts, and alarms.
 
+## Logic Flow
+
+Use `EvaFlow(graph=...)` to render a Logic Flow diagram. The `graph` contains nodes and links between their ports. The component gallery includes a two-node example under **Logic Flow**.
+
 ## Bind a property
 
 Select the package with `packages=["evangelion"]`. Each component publishes its properties and events through its Spaday schema. This switch writes its checked state to the store when the user changes it.
