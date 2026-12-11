@@ -101,6 +101,22 @@ const components = {
   waveform: EvaWaveform,
 };
 
+// WebKit can extend a selection outside the shadow root while React Flow pans.
+function preventFlowTextSelection(event) {
+  const target = event.target;
+  if (
+    event.button !== 0 ||
+    target.closest(
+      "button, input, textarea, select, a[href], [contenteditable]",
+    )
+  )
+    return;
+  const focusTarget = target.closest("[tabindex]");
+  if (focusTarget instanceof HTMLElement)
+    focusTarget.focus({ preventScroll: true });
+  event.preventDefault();
+}
+
 // The fullscreen alarm needs the themed portal container before its first render.
 function Flash({ componentProps }) {
   const [target, setTarget] = useState(null);
@@ -157,6 +173,11 @@ for (const [slug, fields] of Object.entries(catalog)) {
       return (
         <EvaThemeProvider value={theme}>
           <div
+            onMouseDownCapture={
+              slug === "flow" && props.interactive !== false
+                ? preventFlowTextSelection
+                : undefined
+            }
             part="shell"
             className="eu-shell"
             data-theme={theme === "original" ? "amber" : theme}
