@@ -8,6 +8,7 @@
     "fix": "oxlint --fix src && oxfmt --write src examples/pyodide.html package.json"
   },
   "dependencies": {
+    "@1kbgz/spaday-shadcn": "^0.1.0",
     "@ui-sdk/core": "0.1.0-beta.24",
     "@ui-sdk/react": "0.1.0-beta.24",
     "@xyflow/react": "13.0.3",

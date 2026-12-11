@@ -1,5 +1,5 @@
 import { createElement, useState } from "react";
-import { defineReactElement } from "./react-element.js";
+import { defineReactElement } from "@1kbgz/spaday-shadcn";
 import { controls } from "./controls.jsx";
 import catalog from "../../spaday_evangelion/catalog.json";
 import events from "../../spaday_evangelion/events.json";
@@ -149,10 +149,9 @@ const required = {
 for (const [slug, fields] of Object.entries(catalog)) {
   const Component = components[slug];
   if (!Component) throw new Error(`Missing Evangelion component: ${slug}`);
-  defineReactElement(
-    "eva-" + slug,
-    ["options", "theme", ...Object.keys(fields)],
-    ({ options, theme = "original", ...fields }, host) => {
+  defineReactElement("eva-" + slug, {
+    properties: ["options", "theme", ...Object.keys(fields)],
+    render: ({ options, theme = "original", ...fields }, host) => {
       const props = { ...options, ...fields };
       if (required[slug]?.some((key) => props[key] == null)) return null;
       for (const [callback, [event, field]] of Object.entries(
@@ -203,5 +202,5 @@ for (const [slug, fields] of Object.entries(catalog)) {
       );
     },
     stylesheet,
-  );
+  });
 }
