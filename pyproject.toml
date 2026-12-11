@@ -16,7 +16,7 @@ license = "Apache-2.0"
 license-files = ["LICENSE", "LICENSE.evangelion"]
 version = "0.0.0"
 requires-python = ">=3.11"
-keywords = []
+keywords = ["spaday", "Evangelion UI", "React", "shadcn", "web components"]
 
 classifiers = [
     "Development Status :: 3 - Alpha",
