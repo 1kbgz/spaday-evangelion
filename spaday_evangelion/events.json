@@ -1,0 +1,160 @@
+{
+  "accordion": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "connectors": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "input": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "textarea": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "radio": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "segmented-control": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "select": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ],
+    "onOpenChange": [
+      "eva-open-change",
+      "open"
+    ]
+  },
+  "slider": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "tabs": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "toggle-group": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  },
+  "alert-dialog": {
+    "onOpenChange": [
+      "eva-change",
+      "open"
+    ]
+  },
+  "dialog": {
+    "onOpenChange": [
+      "eva-change",
+      "open"
+    ]
+  },
+  "emergency": {
+    "onOpenChange": [
+      "eva-change",
+      "open"
+    ],
+    "onAcknowledge": [
+      "eva-acknowledge"
+    ]
+  },
+  "collapsible": {
+    "onOpenChange": [
+      "eva-change",
+      "open"
+    ]
+  },
+  "popover": {
+    "onOpenChange": [
+      "eva-change",
+      "open"
+    ]
+  },
+  "tooltip": {
+    "onOpenChange": [
+      "eva-change",
+      "open"
+    ]
+  },
+  "switch": {
+    "onCheckedChange": [
+      "eva-change",
+      "checked"
+    ]
+  },
+  "checkbox": {
+    "onCheckedChange": [
+      "eva-change",
+      "checked"
+    ]
+  },
+  "flow": {
+    "onBreachedChange": [
+      "eva-change",
+      "breached"
+    ]
+  },
+  "system-map": {
+    "onSelect": [
+      "eva-select",
+      "selected"
+    ]
+  },
+  "alert-flash": {
+    "onDone": [
+      "eva-done"
+    ]
+  },
+  "sync-block": {
+    "onStateChange": [
+      "eva-state"
+    ]
+  },
+  "phase-plot": {
+    "onStateChange": [
+      "eva-state"
+    ]
+  },
+  "scope": {
+    "onStateChange": [
+      "eva-state"
+    ]
+  },
+  "offset-strips": {
+    "onStateChange": [
+      "eva-state"
+    ]
+  },
+  "checkbox-group": {
+    "onValueChange": [
+      "eva-change",
+      "value"
+    ]
+  }
+}

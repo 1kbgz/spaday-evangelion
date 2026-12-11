@@ -1,0 +1,38 @@
+{
+  "name": "spaday-evangelion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python tools/registry.py && esbuild src/index.jsx --bundle --format=esm --jsx=automatic --loader:.css=empty --minify --legal-comments=inline --outfile=dist/index.js && esbuild src/fonts.css --bundle --minify --loader:.woff=file --loader:.woff2=file --asset-names=fonts/[name] --outfile=dist/fonts.css && python tools/font_licenses.py && mkdir -p ../spaday_evangelion/extension && cp -R dist/. ../spaday_evangelion/extension/ && cp ../LICENSE ../LICENSE.evangelion dist/",
+    "lint": "oxlint src && oxfmt --check src examples/pyodide.html package.json",
+    "fix": "oxlint --fix src && oxfmt --write src examples/pyodide.html package.json"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.24",
+    "@ui-sdk/react": "0.1.0-beta.24",
+    "@xyflow/react": "13.0.3",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource-variable/league-gothic": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/courier-prime": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@fontsource/share-tech-mono": "^5.3.1",
+    "@fontsource/shippori-mincho-b1": "^5.3.1",
+    "esbuild": "0.28.2",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0"
+  },
+  "version": "0.0.0",
+  "description": "Evangelion UI for spaday",
+  "license": "Apache-2.0",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js"
+}

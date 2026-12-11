@@ -1,0 +1,452 @@
+{
+  "accordion": {
+    "items": "json",
+    "value": "json",
+    "disabled": "boolean"
+  },
+  "alert": {
+    "label": "string",
+    "body": "string",
+    "jp": "string",
+    "variant": "string"
+  },
+  "alert-dialog": {
+    "label": "string",
+    "heading": "string",
+    "body": "string",
+    "closeLabel": "string",
+    "open": "boolean"
+  },
+  "alert-flash": {
+    "open": "boolean",
+    "word": "string",
+    "jp": "string",
+    "variant": "string",
+    "duration": "number",
+    "rate": "number",
+    "tag": "string",
+    "speed": "number",
+    "align": "string",
+    "contained": "boolean"
+  },
+  "area-chart": {
+    "data": "json",
+    "xKey": "string",
+    "series": "json",
+    "stacked": "boolean",
+    "axes": "boolean",
+    "legend": "boolean",
+    "height": "number",
+    "curve": "string",
+    "expanded": "boolean",
+    "titleJp": "string",
+    "description": "string",
+    "footer": "string",
+    "footerNote": "string",
+    "ranges": "json"
+  },
+  "bar-chart": {
+    "data": "json",
+    "xKey": "string",
+    "series": "json",
+    "highlight": "json",
+    "axes": "boolean",
+    "legend": "boolean",
+    "height": "number",
+    "warn": "number",
+    "alert": "number",
+    "spike": "boolean",
+    "spikeScale": "number",
+    "status": "json",
+    "tags": "json",
+    "titleJp": "string",
+    "description": "string",
+    "footer": "string",
+    "footerNote": "string",
+    "ranges": "json"
+  },
+  "line-chart": {
+    "data": "json",
+    "xKey": "string",
+    "series": "json",
+    "limit": "number",
+    "legend": "boolean",
+    "height": "number",
+    "curve": "string",
+    "alarm": "json",
+    "status": "json",
+    "ticks": "number",
+    "max": "number",
+    "dots": "boolean",
+    "titleJp": "string",
+    "description": "string",
+    "footer": "string",
+    "footerNote": "string"
+  },
+  "hex-field": {
+    "mode": "string",
+    "intensity": "number",
+    "bands": "json",
+    "tags": "json",
+    "label": "boolean",
+    "eyebrow": "string",
+    "subtitle": "string",
+    "nameplate": "string",
+    "frame": "boolean",
+    "interactive": "boolean",
+    "alarm": "json",
+    "spreadDuration": "number",
+    "spreadCurve": "string",
+    "spreadLoop": "boolean",
+    "spreadProgress": "number"
+  },
+  "at-field-monitor": {
+    "mode": "string",
+    "intensity": "number",
+    "bands": "json",
+    "tags": "json",
+    "eyebrow": "string",
+    "subtitle": "string",
+    "nameplate": "string",
+    "frame": "boolean",
+    "interactive": "boolean",
+    "alarm": "json",
+    "spreadDuration": "number",
+    "spreadCurve": "string",
+    "spreadLoop": "boolean",
+    "spreadProgress": "number",
+    "unitLabel": "string",
+    "headline": "string",
+    "subline": "string",
+    "headerJp": "string",
+    "showOverlay": "boolean"
+  },
+  "badge": {
+    "label": "string",
+    "variant": "string"
+  },
+  "button": {
+    "label": "string",
+    "variant": "string",
+    "disabled": "boolean"
+  },
+  "card": {
+    "label": "string",
+    "number": "string",
+    "heading": "string"
+  },
+  "checkbox": {
+    "label": "string",
+    "checked": "boolean",
+    "disabled": "boolean"
+  },
+  "collapsible": {
+    "label": "string",
+    "body": "string",
+    "open": "boolean",
+    "disabled": "boolean"
+  },
+  "connectors": {
+    "value": "json",
+    "interactive": "boolean",
+    "sweepKey": "json",
+    "defaultValue": "json",
+    "sweepOnMount": "boolean",
+    "variant": "string",
+    "traces": "boolean",
+    "borderLine": "boolean",
+    "absoluteLines": "boolean",
+    "labels": "string"
+  },
+  "countdown": {
+    "mins": "string",
+    "secs": "string",
+    "centis": "string"
+  },
+  "dialog": {
+    "label": "string",
+    "heading": "string",
+    "body": "string",
+    "closeLabel": "string",
+    "open": "boolean"
+  },
+  "emergency-hex": {
+    "word": "string",
+    "size": "number",
+    "lit": "boolean",
+    "tone": "string",
+    "ignite": "boolean",
+    "grain": "json",
+    "decorative": "boolean"
+  },
+  "emergency": {
+    "label": "string",
+    "message": "string",
+    "code": "string",
+    "open": "boolean",
+    "sound": "boolean",
+    "dismissible": "boolean",
+    "seed": "number",
+    "from": "string",
+    "igniteMs": "number",
+    "pulse": "string"
+  },
+  "emergency-trigger": {
+    "label": "string",
+    "emergency": "json",
+    "disabled": "boolean"
+  },
+  "flow": {
+    "graph": "json",
+    "breached": "json",
+    "interactive": "boolean",
+    "height": "number",
+    "edgeBreach": "string",
+    "phoneFit": "boolean",
+    "controls": "json",
+    "defaultBreached": "json",
+    "fitView": "boolean",
+    "fitViewOptions": "json"
+  },
+  "waveform": {
+    "phase": "number",
+    "paused": "boolean",
+    "tolerance": "number",
+    "height": "json",
+    "reference": "boolean",
+    "amplitude": "number",
+    "speed": "number",
+    "cycles": "number",
+    "axis": "boolean",
+    "ticks": "json",
+    "grid": "boolean",
+    "rails": "boolean",
+    "subtitle": "string",
+    "readout": "json",
+    "legend": "json",
+    "header": "boolean",
+    "colors": "json"
+  },
+  "input": {
+    "label": "string",
+    "value": "string",
+    "placeholder": "string",
+    "disabled": "boolean"
+  },
+  "textarea": {
+    "label": "string",
+    "value": "string",
+    "placeholder": "string",
+    "disabled": "boolean"
+  },
+  "progress": {
+    "label": "string",
+    "value": "number",
+    "min": "number",
+    "max": "number",
+    "showValue": "boolean",
+    "tone": "string",
+    "size": "string",
+    "indeterminate": "boolean",
+    "box": "boolean"
+  },
+  "meter": {
+    "label": "string",
+    "value": "number",
+    "min": "number",
+    "max": "number",
+    "low": "number",
+    "high": "number",
+    "optimum": "number",
+    "showValue": "boolean",
+    "ticks": "json",
+    "segments": "number",
+    "tone": "string",
+    "marks": "boolean",
+    "size": "string",
+    "box": "boolean"
+  },
+  "level-bars": {
+    "label": "string",
+    "columns": "json",
+    "segments": "number",
+    "threshold": "number",
+    "max": "number",
+    "thresholdLine": "boolean",
+    "thresholdLabel": "string",
+    "labels": "boolean",
+    "box": "boolean"
+  },
+  "popover": {
+    "label": "string",
+    "heading": "string",
+    "body": "string",
+    "open": "boolean"
+  },
+  "radio": {
+    "items": "json",
+    "value": "string",
+    "disabled": "boolean"
+  },
+  "segmented-control": {
+    "items": "json",
+    "value": "string",
+    "disabled": "boolean"
+  },
+  "select": {
+    "items": "json",
+    "label": "string",
+    "value": "string",
+    "open": "boolean",
+    "disabled": "boolean"
+  },
+  "slider": {
+    "label": "string",
+    "value": "number",
+    "min": "number",
+    "max": "number",
+    "step": "number",
+    "disabled": "boolean"
+  },
+  "switch": {
+    "label": "string",
+    "checked": "boolean",
+    "disabled": "boolean"
+  },
+  "stat-tile": {
+    "label": "string",
+    "value": "json",
+    "unit": "string",
+    "caption": "string",
+    "tone": "string",
+    "labelJp": "string"
+  },
+  "status-plate": {
+    "label": "string",
+    "tone": "string",
+    "live": "boolean",
+    "labelJp": "string"
+  },
+  "phase-plot": {
+    "channels": "json",
+    "scenario": "string",
+    "paused": "boolean",
+    "threshold": "number",
+    "caption": "string",
+    "captionJp": "string",
+    "unit": "string",
+    "showLabels": "boolean",
+    "showScale": "boolean",
+    "showLimit": "boolean",
+    "duration": "number",
+    "offsets": "json",
+    "range": "number",
+    "frequency": "number",
+    "history": "number",
+    "spread": "number"
+  },
+  "scope": {
+    "channels": "json",
+    "scenario": "string",
+    "paused": "boolean",
+    "threshold": "number",
+    "caption": "string",
+    "captionJp": "string",
+    "unit": "string",
+    "showReference": "boolean",
+    "showGrid": "boolean",
+    "showScale": "boolean",
+    "alarm": "string",
+    "alarmJp": "string",
+    "duration": "number",
+    "offsets": "json",
+    "range": "number",
+    "frequency": "number",
+    "history": "number",
+    "spread": "number"
+  },
+  "offset-strips": {
+    "channels": "json",
+    "scenario": "string",
+    "paused": "boolean",
+    "threshold": "number",
+    "caption": "string",
+    "captionJp": "string",
+    "unit": "string",
+    "showLabels": "boolean",
+    "showValues": "boolean",
+    "showTags": "boolean",
+    "showTimeAxis": "boolean",
+    "tags": "json",
+    "duration": "number",
+    "offsets": "json",
+    "range": "number",
+    "frequency": "number",
+    "history": "number",
+    "spread": "number"
+  },
+  "system-map": {
+    "nodes": "json",
+    "links": "json",
+    "groups": "json",
+    "selected": "string",
+    "layout": "string",
+    "defaultSelected": "string",
+    "compact": "boolean",
+    "animate": "boolean",
+    "minScale": "number"
+  },
+  "tabs": {
+    "items": "json",
+    "value": "string"
+  },
+  "table": {
+    "rows": "json",
+    "columns": "json"
+  },
+  "toast": {
+    "label": "string",
+    "jp": "string",
+    "variant": "string"
+  },
+  "toggle-group": {
+    "items": "json",
+    "value": "json",
+    "multiple": "boolean",
+    "disabled": "boolean"
+  },
+  "tooltip": {
+    "label": "string",
+    "body": "string",
+    "open": "boolean"
+  },
+  "sync-block": {
+    "channels": "json",
+    "scenario": "string",
+    "paused": "boolean",
+    "threshold": "number",
+    "titleJp": "string",
+    "source": "string",
+    "meta": "string",
+    "showHeader": "boolean",
+    "showStatus": "boolean",
+    "scopeAlarm": "string",
+    "scopeAlarmJp": "string",
+    "showReadouts": "boolean",
+    "showPlot": "boolean",
+    "showScope": "boolean",
+    "showStrips": "boolean",
+    "duration": "number",
+    "offsets": "json",
+    "range": "number",
+    "frequency": "number",
+    "history": "number",
+    "spread": "number"
+  },
+  "checkbox-group": {
+    "label": "string",
+    "items": "json",
+    "value": "json",
+    "disabled": "boolean"
+  }
+}

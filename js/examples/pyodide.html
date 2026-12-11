@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Evangelion UI for spaday</title>
+    <link rel="stylesheet" href="./components/evangelion/fonts.css" />
+  </head>
+  <body>
+    <p id="status" role="status">Loading Python in the browser…</p>
+    <div id="root"></div>
+    <script type="module">
+      import {
+        init,
+        mount,
+        Store,
+        bindUrl,
+      } from "./runtime/spaday/cdn/index.js";
+      import "./components/evangelion/index.js";
+      const status = document.querySelector("#status");
+      try {
+        const { loadPyodide } =
+          await import("https://cdn.jsdelivr.net/pyodide/v314.0.4/full/pyodide.mjs");
+        const pyodide = await loadPyodide();
+        await pyodide.loadPackage(["micropip", "anyio"]);
+        const wheels = await (await fetch("./wheels.json")).json();
+        pyodide.globals.set(
+          "wheels_json",
+          JSON.stringify(
+            Object.values(wheels).map(
+              (path) => new URL(path, location.href).href,
+            ),
+          ),
+        );
+        pyodide.globals.set(
+          "example_name",
+          new URLSearchParams(location.search).get("example") === "gallery"
+            ? "gallery"
+            : "example",
+        );
+        const config = JSON.parse(
+          await pyodide.runPythonAsync(`
+import importlib, json, micropip
+await micropip.install([*json.loads(wheels_json), "starlette"])
+example = importlib.import_module(f"spaday_evangelion.{example_name}")
+json.dumps(dict(tree=example.page.to_node(), store=example.initial_store,
+                url=example.url_fields, styles=example.styles, title=example.title))
+`),
+        );
+        await init({ module_or_path: "./runtime/spaday/pkg/spaday_bg.wasm" });
+        const style = document.createElement("style");
+        style.textContent = config.styles;
+        document.head.append(style);
+        document.title = config.title;
+        const store = new Store(config.store);
+        bindUrl(store, config.url);
+        mount(document.querySelector("#root"), config.tree, store);
+        status.remove();
+      } catch (error) {
+        status.textContent = String(error);
+        throw error;
+      }
+    </script>
+  </body>
+</html>
