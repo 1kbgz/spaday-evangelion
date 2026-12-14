@@ -14,7 +14,7 @@ description = "Evangelion UI for spaday"
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE", "LICENSE.evangelion"]
-version = "0.0.0"
+version = "0.1.0"
 requires-python = ">=3.11"
 keywords = ["spaday", "Evangelion UI", "React", "shadcn", "web components"]
 
@@ -68,7 +68,7 @@ Repository = "https://github.com/1kbgz/spaday-evangelion"
 Homepage = "https://github.com/1kbgz/spaday-evangelion"
 
 [tool.bumpversion]
-current_version = "0.0.0"
+current_version = "0.1.0"
 commit = true
 tag = true
 commit_args = "-s"

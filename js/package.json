@@ -30,7 +30,7 @@
     "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0"
   },
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Evangelion UI for spaday",
   "license": "Apache-2.0",
   "files": [
